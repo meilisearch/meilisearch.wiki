@@ -1,1 +1,1 @@
-Welcome to the MeiliSearch wiki!
+Welcome to the MeiliSearch wiki !
